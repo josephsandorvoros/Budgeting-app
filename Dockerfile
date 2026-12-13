@@ -20,3 +20,4 @@ ENV BUDGET_PORT=8765
 EXPOSE 8765
 
 CMD ["python", "backend/main.py"]
+
